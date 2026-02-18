@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodoma Original Quality Mattress | Unmatched Comfort</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f5f2;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            display: flex;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 300px;
+            background: linear-gradient(to bottom, #1a3a5f, #2c5282);
+            color: white;
+            padding: 30px 20px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #ffd166;
+            text-align: center;
+            border-bottom: 2px solid rgba(255,209,102,0.3);
+            padding-bottom: 15px;
+        }
+
+        .sidebar h3 {
+            color: #ffd166;
+            margin: 25px 0 15px;
+            font-size: 18px;
+            border-left: 4px solid #ffd166;
+            padding-left: 10px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            margin-left: 10px;
+        }
+
+        .sidebar li {
+            padding: 10px 0;
+            border-bottom: 1px dotted rgba(255,255,255,0.1);
+        }
+
+        .sidebar i {
+            margin-right: 10px;
+            color: #ffd166;
+            width: 20px;
+        }
+
+        .highlight-box {
+            background: rgba(255,209,102,0.15);
+            border-left: 4px solid #ffd166;
+            padding: 15px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 40px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .header h1 {
+            color: #1a3a5f;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            color: #2c5282;
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        .banner {
+            background: linear-gradient(rgba(26,58,95,0.9), rgba(44,82,130,0.9)), url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 40px;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .banner h2 {
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .banner .highlight {
+            color: #ffd166;
+            font-weight: bold;
+        }
+
+        .content-section {
+            margin-bottom: 40px;
+        }
+
+        .content-section h3 {
+            color: #1a3a5f;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #ffd166;
+            display: inline-block;
+        }
+
+        .content-section p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature {
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #2c5282;
+        }
+
+        .feature h4 {
+            color: #1a3a5f;
+            margin-bottom: 10px;
+        }
+
+        .cta {
+            background: linear-gradient(to right, #1a3a5f, #2c5282);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .cta h3 {
+            color: #ffd166;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffd166;
+            color: #1a3a5f;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #ffc745;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: static;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">DODOMA ORIGINAL</div>
+            
+            <div class="highlight-box">
+                <h3>Why Dodoma Quality 1?</h3>
+                <p>The pinnacle of mattress engineering, combining traditional craftsmanship with modern comfort technology.</p>
+            </div>
+
+            <h3><i class="fas fa-certificate"></i> Key Features</h3>
+            <ul>
+                <li><i class="fas fa-check"></i> 100% Natural Materials</li>
+                <li><i class="fas fa-check"></i> Orthopedic Support</li>
+                <li><i class="fas fa-check"></i> Premium Durability</li>
+                <li><i class="fas fa-check"></i> Hypoallergenic Layers</li>
+                <li><i class="fas fa-check"></i> Temperature Regulation</li>
+                <li><i class="fas fa-check"></i> 10-Year Warranty</li>
+            </ul>
+
+            <h3><i class="fas fa-star"></i> Benefits</h3>
+            <ul>
+                <li><i class="fas fa-heart"></i> Spinal Alignment</li>
+                <li><i class="fas fa-bed"></i> Deep Sleep Cycles</li>
+                <li><i class="fas fa-shield-alt"></i> Pressure Relief</li>
+                <li><i class="fas fa-leaf"></i> Eco-Friendly</li>
+            </ul>
+
+            <div class="highlight-box">
+                <h3>Expert Approved</h3>
+                <p>Recommended by orthopedic specialists for back pain relief and proper sleep posture.</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="header">
+                <h1>The Dodoma Original Quality Mattress</h1>
+                <p class="tagline">Where Tradition Meets Unmatched Comfort</p>
+            </div>
+
+            <div class="banner">
+                <h2>Experience the <span class="highlight">Quality 1</span> Difference</h2>
+            </div>
+
+            <div class="content-section">
+                <h3>The Story of Dodoma Craftsmanship</h3>
+                <p>For over three decades, Dodoma has been synonymous with exceptional sleep quality. Our <strong>Original Quality 1 Mattress</strong> represents the culmination of this heritage—a perfect blend of time-honored techniques and innovative sleep science.</p>
+                <p>Each mattress is meticulously crafted by master artisans who understand that true comfort comes from balance: the right support for your body, the right resilience for longevity, and the right materials for health-conscious living.</p>
+            </div>
+
+            <div class="content-section">
+                <h3>Why Your Mattress Matters</h3>
+                <p>We spend approximately one-third of our lives sleeping, yet many underestimate the importance of a quality mattress. A proper mattress does more than provide comfort—it supports spinal alignment, reduces pressure points, and ensures restorative sleep cycles.</p>
+                <p>The Dodoma Quality 1 is engineered specifically to address these needs with its multi-layer construction, each serving a distinct purpose for your wellbeing.</p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <h4>Layer 1: Natural Latex Comfort</h4>
+                    <p>Responsive surface that adapts to your body shape, providing cushioning while maintaining support.</p>
+                </div>
+                <div class="feature">
+                    <h4>Layer 2: Memory Foam Transition</h4>
+                    <p>Distributes weight evenly and reduces motion transfer—perfect for partners with different sleep schedules.</p>
+                </div>
+                <div class="feature">
+                    <h4>Layer 3: Individually Wrapped Coils</h4>
+                    <p>Provides targeted support to different body zones and enhances airflow for temperature regulation.</p>
+                </div>
+                <div class="feature">
+                    <h4>Layer 4: Reinforced Edge Support</h4>
+                    <p>Prevents sagging and increases usable sleep surface by up to 30% compared to conventional mattresses.</p>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>The Dodoma Difference</h3>
+                <p>What sets the Dodoma Quality 1 apart is our commitment to <strong>sustainable manufacturing</strong>. We source natural, renewable materials and employ processes that minimize environmental impact without compromising on durability.</p>
+                <p>Our mattresses undergo rigorous testing—surpassing international standards for durability, safety, and comfort. Each component is selected for its specific contribution to sleep health, creating a holistic sleep ecosystem.</p>
+            </div>
+
+            <div class="cta">
+                <h3>Ready to Transform Your Sleep?</h3>
+                <p>Invest in a mattress that invests in your health. The Dodoma Original Quality 1 comes with a 100-night trial and 10-year warranty—because we believe in our craftsmanship.</p>
+                <a href="#" class="btn">GET YOUR DODOMA MATTRESS TODAY</a>
+                <p style="margin-top: 15px; font-size: 0.9rem;">Free Delivery • 100-Night Trial • Certified Organic Materials</p>
+            </div>
+
+            <div class="footer">
+                <p>© 2023 Dodoma Sleep Systems. All rights reserved. | Handcrafted with precision since 1990</p>
+                <p>This is a demonstration page for educational purposes.</p>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Simple interactivity for sidebar items
+        document.querySelectorAll('.sidebar li').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.backgroundColor = 'rgba(255,209,102,0.1)';
+                this.style.paddingLeft = '15px';
+                this.style.transition = 'all 0.3s ease';
+            });
+            item.addEventListener('mouseleave', function() {
+                this.style.backgroundColor = 'transparent';
+                this.style.paddingLeft = '0';
+            });
+        });
+
+        // CTA button animation
+        const ctaBtn = document.querySelector('.btn');
+        ctaBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            alert("Thank you for your interest in Dodoma Original Quality Mattress! This is a demo page. For actual purchases, please visit our official website.");
+        });
+    </script>
+</body>
+</html>
